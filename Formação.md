@@ -12,7 +12,7 @@
 
 * Jogos Digitais (Superior de Tecnologia) - Pontifícia Universidade Católica de Campinas, Campinas (SP) — Tecnólogo.
 
-
+## 
 
 **2011 – 2014**
 
