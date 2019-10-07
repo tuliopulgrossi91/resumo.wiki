@@ -17,3 +17,5 @@
 **LinkedIn :** [Tulio Pulgrossi](https://br.linkedin.com/in/tulio-pulgrossi)
 
 
+
+Imagens por **[pixabay](https://pixabay.com/pt/)**.
