@@ -1,3 +1,19 @@
+![Network](https://cdn.pixabay.com/photo/2015/10/21/08/22/media-998990_960_720.jpg)
+
+
+
 # Contato
+
+
+
+**E-mail :** tuliopulgrossi91@gmail.com
+
+
+
+**Facebook :** [Tulio Pulgrossi](https://www.facebook.com/tulio.pulgrossi)
+
+
+
+**LinkedIn :** [Tulio Pulgrossi](https://br.linkedin.com/in/tulio-pulgrossi)
 
 
