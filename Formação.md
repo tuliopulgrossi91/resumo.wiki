@@ -2,20 +2,22 @@
 
 
 
-2015 – 2017
+# Estudos
 
 
 
-Jogos Digitais (Superior de Tecnologia) - Pontifícia Universidade
-Católica de Campinas, Campinas (SP) — Tecnólogo.
-
-
-***
-
-
-2011 – 2014
+**2015 – 2017**
 
 
 
-Sistemas de Informação - Unesulbahia Faculdades Integradas,
-Eunápolis (BA) — Bacharelado.
+* Jogos Digitais (Superior de Tecnologia) - Pontifícia Universidade Católica de Campinas, Campinas (SP) — Tecnólogo.
+
+
+
+**2011 – 2014**
+
+
+
+* Sistemas de Informação - Unesulbahia Faculdades Integradas, Eunápolis (BA) — Bacharelado.
+
+
