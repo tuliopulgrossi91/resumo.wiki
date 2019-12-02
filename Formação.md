@@ -5,6 +5,13 @@
 # Estudos
 
 
+**2019 – Atualmente**
+
+
+
+* Especialização em Design de Interação UX/UI.
+
+## 
 
 **2015 – 2017**
 
@@ -19,5 +26,3 @@
 
 
 * Sistemas de Informação - Unesulbahia Faculdades Integradas, Eunápolis (BA) — Bacharelado.
-
-
