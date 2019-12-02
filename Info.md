@@ -6,6 +6,10 @@
 
 
 
+**Telefone (Whatsapp) :** (19)99696-1991
+
+
+
 **E-mail :** tuliopulgrossi91@gmail.com
 
 
