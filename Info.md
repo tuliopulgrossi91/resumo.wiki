@@ -6,6 +6,16 @@
 
 
 
+**Endereço :** 
+
+Rua Jasmim 28 - Bairro Chácara Primavera
+
+Condomínio Cittá di Roma - Apartamento 1502, Bloco A 
+
+CEP 13087460
+
+
+
 **Telefone (Whatsapp) :** (19)99696-1991
 
 
