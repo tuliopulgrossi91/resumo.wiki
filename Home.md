@@ -4,7 +4,13 @@
 
 # Portfólio
 
+[Repositórios - GitHub](https://github.com/tuliopulgrossi91)
 
+## Ultimos Projetos
+
+[Flutter - Nipponbunka](https://github.com/tuliopulgrossi91/nipponbunka)
+
+[Flutter - Login App](https://github.com/tuliopulgrossi91/flutter_login_app)
 
 ## Outros Projetos
 
