@@ -5,7 +5,7 @@
 # Estudos
 
 
-**2019 – Atualmente**
+**2019 – 2020**
 
 
 
