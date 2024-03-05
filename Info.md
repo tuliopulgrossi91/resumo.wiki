@@ -2,23 +2,7 @@
 
 
 
-# Contato
-
-
-
-**Telefone (Whatsapp) :** (19)99696-1991
-
-
-
-**E-mail :** tuliopulgrossi91@gmail.com
-
-
-
-**Facebook :** [Tulio Pulgrossi](https://www.facebook.com/tuliopulgrossi.social)
-
-
-
-**LinkedIn :** [Tulio Pulgrossi](https://br.linkedin.com/in/tulio-pulgrossi)
+# Créditos 
 
 
 
