@@ -4,9 +4,9 @@
 
 # Portfólio
 
-[Repositórios - GitHub](https://github.com/tuliopulgrossi91)
-
 ## Ultimos Projetos
+
+[Itch.io](https://tuliopulgrossi.itch.io/)
 
 [Flutter - Nipponbunka](https://github.com/tuliopulgrossi91/nipponbunka)
 
@@ -14,10 +14,10 @@
 
 ## Outros Projetos
 
-* [Google Play - Zok Games Studio](https://play.google.com/store/apps/developer?id=Zok+Games+Studio)
-
 * [Global Game Jam 2016 - Once Upon a Tile](https://globalgamejam.org/2016/games/once-upon-tile)
 
-* [Itch.io](https://tuliopulgrossi.itch.io/)
+* [Repositório - GitHub](https://github.com/tuliopulgrossi91)
+
+
 
 
