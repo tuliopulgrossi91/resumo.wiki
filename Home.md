@@ -6,11 +6,11 @@
 
 ## Ultimos Projetos
 
-[Itch.io](https://tuliopulgrossi.itch.io/)
+* [Itch.io](https://tuliopulgrossi.itch.io/)
 
-[Flutter - Nipponbunka](https://github.com/tuliopulgrossi91/nipponbunka)
+* [Flutter - Nipponbunka](https://github.com/tuliopulgrossi91/nipponbunka)
 
-[Flutter - Login App](https://github.com/tuliopulgrossi91/flutter_login_app)
+* [Flutter - Login App](https://github.com/tuliopulgrossi91/flutter_login_app)
 
 ## Outros Projetos
 
