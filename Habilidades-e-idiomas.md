@@ -6,6 +6,10 @@
 
 
 
+* Aseprite
+
+
+
 * Godot
 
 
@@ -15,16 +19,3 @@
 
 
 * Gamemaker
-
-
-
-***
-
-
-* Português
-
-
-
-* Inglês
-
-
